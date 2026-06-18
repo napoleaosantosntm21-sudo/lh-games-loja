@@ -1,4 +1,10 @@
-
+export class Produto {
+    id: any;
+    produto: string = "";
+    descricao: string = "";
+    foto: string = "";
+    preco: number = 0;
+}
 
 
 
