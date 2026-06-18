@@ -1,25 +1,26 @@
 {
-    "produtos": [
-        {
-            "id": 1,
-            "produto": "Jogo 1",
-            "descricao": "Descrição do jogo 1",
-            "foto": "jogo1.PNG",
-            "preco": 300
-        },
-        {
-            "id": 2,
-            "produto": "Jogo 2",
-            "descricao": "Descrição do jogo 2",
-            "foto": "jogo2.PNG",
-            "preco": 200
-        },
-        {
-            "id": 3,
-            "produto": "Jogo 3",
-            "descricao": "Descrição do jogo 3",
-            "foto": "jogo3.PNG",
-            "preco": 400
-        }
-    ]
+  "produtos": [
+    {
+      "id": "c0jvkIfM7RM",
+      "produto": "Jogo 1",
+      "descricao": "Descrição do Jogo 1",
+      "foto": "jogo1.PNG",
+      "preco": 350
+    },
+    {
+      "id": "VwbpmhrTwX8",
+      "produto": "Jogo 2",
+      "descricao": "Descrição do Jogo 2",
+      "foto": "jogo2.PNG",
+      "preco": 250
+    },
+    {
+      "id": "bu6gm4NtbiI",
+      "produto": "Jogo 3",
+      "descricao": "Descrição do Jogo 3",
+      "foto": "jogo3.PNG",
+      "preco": 340
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
